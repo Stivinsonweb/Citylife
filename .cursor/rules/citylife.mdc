@@ -1,0 +1,30 @@
+---
+description: Convenciones de desarrollo para CityLife
+globs: **/*.{ts,tsx}
+---
+
+# CityLife — Reglas de desarrollo
+
+## Stack obligatorio
+React Native, Expo Router, TypeScript, Zustand, React Native Paper, NativeWind, React Hook Form, Zod.
+
+## Prohibido
+Backend, APIs remotas, Firebase, Supabase, servicios cloud. MVP offline-first.
+
+## Diseño
+- Color primario: #0057FF
+- Modo oscuro profesional (no invertir colores automáticamente)
+- Bordes: 20px / 24px
+- Iconos: Lucide exclusivamente
+- Sin emojis en UI
+
+## Arquitectura
+- Pantallas en `app/` (Expo Router)
+- Lógica de negocio en `src/features/`
+- Componentes reutilizables en `src/components/`
+- Estado global en `src/store/`
+- Datos mock en `src/data/`
+- Tipos en `src/types/`
+
+## Calidad
+Antes de crear UI: ¿Parece app publicada en App Store / Google Play?
